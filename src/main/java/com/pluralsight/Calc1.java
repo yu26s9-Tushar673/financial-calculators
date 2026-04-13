@@ -2,7 +2,8 @@ package com.pluralsight;
 
 import java.util.Scanner;
 
-public class Calc1 {
+public class Calc1
+{
 
     public static void calc1(double loan, double interest, int time)
     {
@@ -15,11 +16,6 @@ public class Calc1 {
 
         System.out.printf("Monthly Payment : $%.2f", monthlyPayment);
         System.out.printf("\nTotal Interest : $%.2f", interestPaid);
-    }
-
-    public static void calc2()
-    {
-        //
     }
 
     static void main()
